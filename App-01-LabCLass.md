@@ -16,4 +16,4 @@ The LabClass class represents an enrolment list for one lab class. It stores the
 *To be completed by the student*
 [Example of Testing](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/app01-lab-classes/app01-Testing.txt)
 ## Evaluation
-*To be completed by the student*
+*During this task I succeeded in creating a new lab class, enrolling three new students and implementing the date, room number and instructors information, I also succeeded in testing the students (objects) by invoking the methods that edit the credits and the students names.*
