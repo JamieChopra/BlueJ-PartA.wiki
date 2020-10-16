@@ -13,8 +13,8 @@ The LabClass class represents an enrolment list for one lab class. It stores the
 ## Design
 ![App01 Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App01-classes.jpg)
 ## Testing
-Requirement 1: https://github.com/JamieChopra/BlueJ-PartA/blob/master/app01-lab-classes/Testing%20App01.txt
-Requirement 2: https://github.com/JamieChopra/BlueJ-PartA/blob/master/app01-lab-classes/Testing%20App01%202.txt
+*Requirement 1: https://github.com/JamieChopra/BlueJ-PartA/blob/master/app01-lab-classes/Testing%20App01.txt
+*Requirement 2: https://github.com/JamieChopra/BlueJ-PartA/blob/master/app01-lab-classes/Testing%20App01%202.txt
 
 ## Evaluation
 During this task I succeeded in creating a new lab class, enrolling three new students and implementing the date, room number and instructors information, I also succeeded in testing the students (objects) by invoking the methods that edit the credits and the students names.
