@@ -69,4 +69,4 @@ This concept is introduced in Chapter 6 of BlueJ
 ## Testing
 https://github.com/JamieChopra/BlueJ-PartA/blob/master/app02-ticketmachine/Testing%20App02
 ## Evaluation
-*To be completed by the student*
+In this project I have succeeded in completing the tasks set by editing the code in order to create a new class Ticket and editing the code of the TicketMachine in order to allow for three new tickets to be available for purchased with the information presented with their date purchased, price and destination. When implementing this new code I have learnt to include new features of java one of the main ones being if statements. Overall I have succeeded in this project as I have learnt new features of java/bluej and also left comments throughout the code, therefore if this was a team based project the information and code I have implemented would be clearly presented to my colleagues.
