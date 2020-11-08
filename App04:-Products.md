@@ -27,5 +27,5 @@ You must create a StockManager object that can be called stock, or manager.  The
 ## UML Design
 
 ## Testing
-
+https://github.com/JamieChopra/BlueJ-PartA/blob/master/app04-products/Testing%20App04
 ## Evaluation
