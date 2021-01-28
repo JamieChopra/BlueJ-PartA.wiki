@@ -60,13 +60,10 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
+| 16 | Search Product | name = "Samsung" | 2 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
 
-*Rename should have been added, and rename with a blank name*
-
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
+## Testing
 [Tests 1 to 7.txt]()   
 [Tests 8 to 17.txt]()   
 
