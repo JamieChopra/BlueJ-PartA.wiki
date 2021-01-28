@@ -68,8 +68,14 @@ https://github.com/JamieChopra/BlueJ-PartA/blob/master/app05-stock/Testing%201%2
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-* Feature 1
-* Feature 2
-* Feature 3
-* Feature 4
-* Feature 5
+* Feature 1:
+Creating a price variable that is set to a product / added to a product when created, this is required when buying a product as a user must be presented
+with the value of each product.
+* Feature 2:
+Methods for creating and storing a user accounts (could implement using a list), also creating a balance variable in which they can deposit money into their balance in order to buy products.
+* Feature 3:
+Method for checking whether a user has a valid amount of money to purchase the products they wish to purchase, this could be implemented by an if statement checking if their balance > product and if so balance = balance - product and the purchase is successful, and else it would produce a message to the user stating they do not have sufficient funds.
+* Feature 4:
+A basket which is an ArrayList that stores the items a user wishes to purchase and calculates the total value of the price of the products they are wishing to buy.
+* Feature 5:
+A method for storing a users shipping address to their account, this would give the ability for Amazon to gain the information needed to deliver the products purchased in their baskets to their address.
