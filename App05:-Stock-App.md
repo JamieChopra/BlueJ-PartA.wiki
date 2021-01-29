@@ -64,7 +64,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 17 | Low Stock | amount = 2 | 3 Products Listed | All products with low stock listed | |
 
 ## Testing
-https://github.com/JamieChopra/BlueJ-PartA/blob/master/app05-stock/Testing%201%20to%207.txt
+https://github.com/JamieChopra/BlueJ-PartA/blob/master/app05-stock/Testing%20App05.txt
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
