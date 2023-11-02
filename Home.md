@@ -1,4 +1,4 @@
-Welcome to the BlueJ-PartA wiki!
+# Java Object Oriented Programming (OOP) by Jamie Chopra
 1. [App01: Lab Class](https://github.com/JamieChopra/BlueJ-PartA/wiki/App01:-LabClass)   
 2. [App02: Ticket Machine](https://github.com/JamieChopra/BlueJ-PartA/wiki/App02:-TicketMachine)   
 3. [App03: Student Grades](https://github.com/JamieChopra/BlueJ-PartA/wiki/App03:-Student-Grades)   
