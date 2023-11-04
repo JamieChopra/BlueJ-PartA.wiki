@@ -1,5 +1,4 @@
 # CO452-20S1 Programming Concepts (Java)
-Jamie Chopra
 ## Course: BSc Cyber Security
 This GitHub repository is a display of multiple applications I developed using the Java Programming Language
 ## Applications
