@@ -1,5 +1,5 @@
 # CO452-20S1 Programming Concepts (Java)
-## Course: BSc Cyber Security
+## Course: BSc (Hons) Cyber Security
 This GitHub repository is a display of multiple applications I developed using the Java Programming Language
 ## Applications
 1. [App01: Lab Class](https://github.com/JamieChopra/BlueJ-PartA/wiki/App01:-LabClass)   
